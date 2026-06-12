@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hinglish Tasks Batch Audit Dashboard - Rubric Performance</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+
+    <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 border-b border-slate-200 pb-6">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-800">Hinglish Tasks Audit Dashboard</h1>
+                <p class="text-slate-500 mt-1">Batch Performance Breakdown by Quality Rubric Attributes</p>
+            </div>
+            <div class="mt-4 md:mt-0 px-4 py-2 bg-amber-50 text-amber-700 font-semibold text-sm rounded-full border border-amber-200">
+                Batch Status: Under Evaluation (50% Audited)
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 flex flex-col justify-between">
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Batch Size</span>
+                <div class="flex items-baseline gap-2 mt-2">
+                    <span class="text-4xl font-bold text-slate-800">40</span>
+                    <span class="text-sm font-medium text-slate-400">Prompts</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 flex flex-col justify-between">
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Pass Rate (Audited)</span>
+                <div class="flex items-baseline gap-2 mt-2">
+                    <span class="text-4xl font-bold text-emerald-600">95.0%</span>
+                    <span class="text-sm font-medium text-emerald-400">19 of 20</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 flex flex-col justify-between">
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Passed Items</span>
+                <div class="flex items-baseline gap-2 mt-2">
+                    <span class="text-4xl font-bold text-emerald-500">19</span>
+                    <span class="text-sm font-medium text-slate-400">Units</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 flex flex-col justify-between">
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Failed Items</span>
+                <div class="flex items-baseline gap-2 mt-2">
+                    <span class="text-4xl font-bold text-rose-600">1</span>
+                    <span class="text-sm font-medium text-rose-400">Metadata Issue</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 lg:col-span-1 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-md font-semibold text-slate-700 mb-4">Audit Funnel Coverage</h3>
+                    
+                    <div class="relative pt-1">
+                        <div class="flex mb-2 items-center justify-between text-xs">
+                            <span class="font-semibold inline-block py-1 px-2 uppercase rounded-full text-blue-600 bg-blue-50">Audited Pipeline</span>
+                            <span class="font-bold text-slate-600">50%</span>
+                        </div>
+                        <div class="overflow-hidden h-3 mb-6 text-xs flex rounded-sm bg-slate-100">
+                            <div style="width:50%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-blue-500"></div>
+                            <div style="width:50%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-slate-200"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3 text-xs">
+                        <div class="flex justify-between items-center bg-emerald-50/50 p-2 rounded-md">
+                            <span class="text-emerald-700 font-medium">Passed (Audited)</span>
+                            <span class="font-bold text-emerald-800">19 Units</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-rose-50/50 p-2 rounded-md">
+                            <span class="text-rose-700 font-medium">Failed (Audited)</span>
+                            <span class="font-bold text-rose-800">1 Unit</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-100 p-2 rounded-md">
+                            <span class="text-slate-600 font-medium">Remaining (Not Audited)</span>
+                            <span class="font-bold text-slate-700">20 Units</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 pt-4 mt-4 border-t border-slate-100">
+                    * Metrics on the right side reflect performance distributions purely across the 20 fully audited tasks.
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xs border border-slate-100 lg:col-span-2">
+                <h3 class="text-md font-semibold text-slate-700 mb-4">Rubric Attribute Performance</h3>
+                
+                <div class="space-y-5">
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-slate-700">Outcome Rating Accuracy <span class="text-xs font-normal text-slate-400">(Task Completion / Efficiency)</span></span>
+                            <span class="text-xs font-semibold text-emerald-600">Avg Score: 3.0 / 3.0</span>
+                        </div>
+                        <div class="flex h-3 w-full bg-slate-100 rounded-sm overflow-hidden">
+                            <div class="bg-emerald-500" style="width: 100%" title="Perfect Quality Score"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-slate-700">Claims Rating Accuracy <span class="text-xs font-normal text-slate-400">(Groundedness / Truthfulness)</span></span>
+                            <span class="text-xs font-semibold text-emerald-600">Avg Score: 3.0 / 3.0</span>
+                        </div>
+                        <div class="flex h-3 w-full bg-slate-100 rounded-sm overflow-hidden">
+                            <div class="bg-emerald-500" style="width: 100%" title="Perfect Groundedness/Truthfulness Score"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-slate-700">Overall Quality Consistency</span>
+                            <span class="text-xs font-semibold text-emerald-600">Avg Score: 3.0 / 3.0</span>
+                        </div>
+                        <div class="flex h-3 w-full bg-slate-100 rounded-sm overflow-hidden">
+                            <div class="bg-emerald-500" style="width: 100%" title="Perfect Consistency Score"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-slate-700">Artifact & Metadata Integrity</span>
+                            <span class="text-xs font-semibold text-rose-600">Avg Score: 2.90 / 3.0</span>
+                        </div>
+                        <div class="flex h-3 w-full bg-slate-100 rounded-sm overflow-hidden">
+                            <div class="bg-emerald-500" style="width: 95%" title="Passed Integrity"></div>
+                            <div class="bg-rose-500" style="width: 5%" title="Failed Integrity"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-6 mt-6 pt-5 border-t border-slate-100 text-xs">
+                    <div class="flex items-center gap-1.5 text-slate-500">
+                        <span class="w-3 h-3 bg-emerald-500 rounded-xs inline-block"></span> Optimal Performance (Score: 3.0 / Compliant)
+                    </div>
+                    <div class="flex items-center gap-1.5 text-slate-500">
+                        <span class="w-3 h-3 bg-rose-500 rounded-xs inline-block"></span> Failure / Process Infraction
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-950 text-slate-300 p-6 rounded-xl shadow-xs border-l-4 border-rose-500">
+            <h4 class="text-sm font-semibold text-white tracking-wider uppercase mb-2 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-rose-500 inline-block animate-pulse"></span> Integrity Infraction Detail
+            </h4>
+            <div class="text-sm text-slate-400 leading-relaxed space-y-1">
+                <p><strong>Impacted Attribute:</strong> Artifact & Metadata Integrity</p>
+                <p><strong>Audit Breakdown:</strong> The task failed because the annotator did not tick the WIP checkbox before entering the Agency Gemini App ID, an administrative error that remains unfixed after rework.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
